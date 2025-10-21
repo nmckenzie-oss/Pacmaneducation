@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Runner Pac-man</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<div id="hud">
+    <div>Score: <span id="score-display">0</span></div>
+    <div>Lives: <span id="lives-display">3</span></div>
+    <div id="question-display">Loading question...</div>
+</div>
+<body>
+    <div id="game-container">
+        <pre id="game-display"></pre>
+    </div>
+
+    <div id="controls">
+        <button id="up-btn">↑ Up</button>
+        <div class="horizontal-controls">
+            <button id="left-btn">← Left</button>
+            <button id="right-btn">→ Right</button>
+        </div>
+        <button id="down-btn">↓ Down</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

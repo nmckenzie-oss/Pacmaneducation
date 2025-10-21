@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "definition": "The process where plants convert light energy into chemical energy is called...",
+        "words": [
+            {"word": "Respiration", "correct": false},
+            {"word": "Photosynthesis", "correct": true},
+            {"word": "Digestion", "correct": false},
+            {"word": "Fermentation", "correct": false}
+        ],
+        "sequence": ["Photosynthesis"]
+    },
+    {
+        "id": 2,
+        "definition": "A **{1}** is an organism that gets energy by feeding on other **{2}**.",
+        "words": [
+            {"word": "Producer", "correct": false},
+            {"word": "Consumers", "correct": true},
+            {"word": "Herbivore", "correct": false},
+            {"word": "Decomposer", "correct": false}
+        ],
+        "sequence": ["Consumers", "Producers"]
+    },
+    {
+        "id": 3,
+        "definition": "The capital of France is **{1}** and the capital of Spain is **{2}**.",
+        "words": [
+            {"word": "Madrid", "correct": true},
+            {"word": "Berlin", "correct": false},
+            {"word": "Paris", "correct": true},
+            {"word": "Rome", "correct": false}
+        ],
+        "sequence": ["Paris", "Madrid"]
+    }
+]

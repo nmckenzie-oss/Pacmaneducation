@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #1a1a1a; /* Dark background */
+    color: #f0f0f0; /* Light text */
+    font-family: Arial, sans-serif;
+}
+
+#game-container {
+    border: 2px solid #00ff00; /* Neon border for retro feel */
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/* Crucial: Use a monospace font for text-based drawing */
+#game-display {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px; /* Adjust size as needed for screen */
+    white-space: pre; /* Preserves whitespace and line breaks */
+    line-height: 1; /* Essential to prevent vertical gaps between rows */
+    margin: 0;
+}
+
+/* Controls styling for touch/iPad use */
+#controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px; /* Adjust as necessary */
+}
+
+.horizontal-controls {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 10px 0;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #00ff00;
+    touch-action: manipulation; /* Improves touch responsiveness */
+}
